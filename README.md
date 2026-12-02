@@ -24,7 +24,7 @@ Tube Tribe is a Next.js web application designed to help video creators connect,
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Shubham-5500/Tube-Tribe.git
    cd tube-tribe
    ```
 
