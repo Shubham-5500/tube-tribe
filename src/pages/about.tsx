@@ -3,73 +3,6 @@ import { Card, CardContent } from "../components/ui/card";
 import { User, Award, Heart, Github, Linkedin } from "lucide-react";
 
 const About = () => {
-  const teamMembers = [
-    {
-      name: "Shubham Mishra",
-      position: "",
-      linkedin: (
-        <a href="https://www.linkedin.com/in/shubham5500/">
-          <Linkedin></Linkedin>
-        </a>
-      ),
-      github: (
-        <a href="https://github.com/Shubham-5500/">
-          <Github></Github>
-        </a>
-      ),
-      image: "/shubham.png",
-      bio: "",
-    },
-    {
-      name: "Vedant Tiwari",
-      position: "",
-      linkedin: (
-        <a href="https://www.linkedin.com/in/vedanttiwari07/">
-          <Linkedin></Linkedin>
-        </a>
-      ),
-      github: (
-        <a href="https://github.com/vedanttiwari07/">
-          <Github></Github>
-        </a>
-      ),
-      image: "/vedant.png",
-      bio: "",
-    },
-    {
-      name: "Vasu Sahu",
-      position: "",
-      linkedin: (
-        <a href="https://www.linkedin.com/in/vasu-sahu-s2ep7/">
-          <Linkedin></Linkedin>
-        </a>
-      ),
-      github: (
-        <a href="https://github.com/VasuS609/">
-          <Github></Github>
-        </a>
-      ),
-      image: "/vasu.png",
-      bio: "",
-    },
-    {
-      name: "Ayush Patel",
-      position: "",
-      linkedin: (
-        <a href="https://www.linkedin.com/in/ayushpatel69/">
-          <Linkedin></Linkedin>
-        </a>
-      ),
-      github: (
-        <a href="https://github.com/6969Ayush6969/">
-          <Github></Github>
-        </a>
-      ),
-      image: "/ayush.png",
-      bio: "",
-    },
-  ];
-
   return (
     <BasicLayout>
       <div className="max-w-7xl mx-auto py-16 px-4 sm:px-6 lg:px-8">
@@ -162,40 +95,6 @@ const About = () => {
                 </p>
               </CardContent>
             </Card>
-          </div>
-        </div>
-
-        {/* Team Section */}
-        <div className="mb-16">
-          <h2 className="text-3xl font-bold mb-8 text-center">Meet Our Team</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {teamMembers.map((member, index) => (
-              <Card
-                key={index}
-                className="border border-border hover:border-primary/50 transition-colors"
-              >
-                <CardContent className="p-6 flex flex-col items-center text-center">
-                  <div className="w-24 h-24 rounded-full overflow-hidden mb-4 border-4 border-primary/20">
-                    <img
-                      src={member.image}
-                      alt={member.name}
-                      className="w-full h-full object-cover"
-                    />
-                  </div>
-                  <h3 className="text-lg font-semibold mb-1">{member.name}</h3>
-                  <p className="text-primary text-sm mb-3">{member.position}</p>
-                  <div className="flex gap-3">
-                    <p className="text-foreground/90 hover:text-primary mb-3 text-sm">
-                      {member.linkedin}
-                    </p>
-                    <p className="text-foreground/90 hover:text-primary mb-3 text-sm">
-                      {member.github}
-                    </p>
-                  </div>
-                  <p className="text-foreground/70 text-sm">{member.bio}</p>
-                </CardContent>
-              </Card>
-            ))}
           </div>
         </div>
 
