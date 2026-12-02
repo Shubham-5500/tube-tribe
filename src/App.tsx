@@ -12,17 +12,17 @@ import Discover from "./pages/Discover";
 import NotFound from "./pages/NotFound";
 import Profile from "./pages/Profile";
 import Chat from "./pages/Chat";
-import Opportunities from "./pages/opportunities";
+import Opportunities from "./pages/Opportunities";
 import Community from "./pages/Community";
-import Features from "./pages/features";
-import GettingStarted from "./pages/getting-started";
-import Tutorials from "./pages/tutorials";
-import HelpCenter from "./pages/help-center";
-import About from "./pages/about";
-import Privacy from "./pages/privacy";
-import Terms from "./pages/terms";
-import Contact from "./pages/contact";
-import CollaborationHub from "./pages/collaboration-hub";
+import Features from "./pages/Features";
+import GettingStarted from "./pages/Getting-Started";
+import Tutorials from "./pages/Tutorials";
+import HelpCenter from "./pages/Help-Center";
+import About from "./pages/About";
+import Privacy from "./pages/Privacy";
+import Terms from "./pages/Terms";
+import Contact from "./pages/Contact";
+import CollaborationHub from "./pages/Collaboration-Hub";
 
 const queryClient = new QueryClient();
 
