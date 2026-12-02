@@ -5,8 +5,6 @@ Tube Tribe is a Next.js web application designed to help video creators connect,
 
 🔗 **[Live Demo](https://tube-tribe.vercel.app/)**
 
-![Tube Tribe Preview](./public/screenshot.png)
-
 ## ✨ Key Features
 - **Creator Discovery & Community:**
 - **Modern Responsive Interface:**
