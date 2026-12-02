@@ -13,7 +13,7 @@ Tube Tribe is a Vite.js web application designed to help video creators connect,
 - **Framework:** Vite.js
 - **Styling:** Tailwind CSS, shadcn/ui
 - **Language:** TypeScript
-- **Deployment:** Vercel
+- **Deployment:** [Vercel](https://vercel.com)
 
 ## 🤖 AI-Assisted Development Workflow
 *Built using AI-assisted engineering to accelerate UI prototyping while maintaining manual control over architecture and user experience.*
@@ -24,7 +24,7 @@ Tube Tribe is a Vite.js web application designed to help video creators connect,
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/Shubham-5500/Tube-Tribe.git
+   git clone https://github.com/Shubham-5500/tube-tribe.git
    cd tube-tribe
    ```
 
