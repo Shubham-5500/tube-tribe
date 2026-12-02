@@ -17,7 +17,7 @@ Tube Tribe is a Vite.js web application designed to help video creators connect,
 
 ## 🤖 AI-Assisted Development Workflow
 *Built using AI-assisted engineering to accelerate UI prototyping while maintaining manual control over architecture and user experience.*
-- **Tools Used:** Lovable.dev
+- **Tools Used:** [Lovable.dev](https://lovable.com)
 - **My Role:** Designed the app concept, structured routes and components, refined responsive styling, and verified deployment on Vercel.
 
 ## 🚀 Getting Started
