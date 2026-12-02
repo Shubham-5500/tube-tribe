@@ -6,8 +6,8 @@ Tube Tribe is a Vite.js web application designed to help video creators connect,
 🔗 **[Live Demo](https://tube-tribe.vercel.app/)**
 
 ## ✨ Key Features
-- **Creator Discovery & Community:**
-- **Modern Responsive Interface:**
+- **Creator Discovery & Community**
+- **Modern Responsive Interface**
 
 ## 🛠️ Tech Stack
 - **Framework:** Vite.js
