@@ -1,11 +1,42 @@
+# Tube Tribe 🎬
+**Unite. Create. Inspire.**
 
-# Tube Tribe
+Tube Tribe is a Next.js web application designed to help video creators connect, collaborate, and grow together.
 
-Join the premier community where YouTubers connect, collaborate, and grow together with cutting-edge tools and real-time engagement.
+🔗 **[Live Demo](https://tube-tribe.vercel.app/)**
 
-Clone this repo https://github.com/Shubham-5500/Tube-Tribe.git
+![Tube Tribe Preview](./public/screenshot.png)
 
-Run the following commands in terminal
+## ✨ Key Features
+- **Creator Discovery & Community:**
+- **Modern Responsive Interface:**
 
-1) npm install
-2) npm run dev
+## 🛠️ Tech Stack
+- **Framework:** Vite js
+- **Styling:** Tailwind CSS, shadcn/ui
+- **Language:** TypeScript
+- **Deployment:** Vercel
+
+## 🤖 AI-Assisted Development Workflow
+*Built using AI-assisted engineering to accelerate UI prototyping while maintaining manual control over architecture and user experience.*
+- **Tools Used:** Lovable.dev
+- **My Role:** Designed the app concept, structured routes and components, refined responsive styling, and verified deployment on Vercel.
+
+## 🚀 Getting Started
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd tube-tribe
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your browser.
