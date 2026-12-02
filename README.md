@@ -1,7 +1,7 @@
 # Tube Tribe 🎬
 **Unite. Create. Inspire.**
 
-Tube Tribe is a Next.js web application designed to help video creators connect, collaborate, and grow together.
+Tube Tribe is a Vite js web application designed to help video creators connect, collaborate, and grow together.
 
 🔗 **[Live Demo](https://tube-tribe.vercel.app/)**
 
